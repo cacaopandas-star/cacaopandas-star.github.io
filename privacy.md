@@ -1,16 +1,18 @@
 # fitness-bot privacy policy
 
-Last updated: 8 December 2026
+Last updated: 12 December 2026
 
 fitness-bot is a personal tool used only by its owner. This policy explains how it handles Google user data.
 
 ## What data it accesses
 
-With the owner's permission, fitness-bot uses read-only access to the owner's own Google Health data in three categories: activity and fitness, health metrics and measurements, and sleep. It does not access any other Google data, and it cannot change or delete anything.
+With the owner's permission, fitness-bot uses read-only access to the owner's own Google Health data. This can include activity and fitness (including exercise GPS location), health metrics and measurements, sleep, nutrition, reproductive health (such as menstrual cycle tracking), logged symptoms, mindfulness, ECG readings and irregular rhythm notifications, and Google Health profile and settings.
+
+It does not access any other Google data, and it cannot add, change or delete anything.
 
 ## How the data is used
 
-The data is used only to give the owner summaries and insights about their own fitness. It is not used for advertising.
+The data is used only to give the owner summaries and insights about their own health and fitness. It is not used for advertising.
 
 ## Sharing
 
